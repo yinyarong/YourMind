@@ -1,0 +1,181 @@
+/* ---- terminal panel ---- */
+.ym-divider {
+  flex: none;
+  width: 6px;
+  background: #d4d4dc;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.ym-divider:hover {
+  background: #b3b3c4;
+}
+
+.ym-terminal {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: #1e1e1e;
+  color: #dddddd;
+  font: 12px system-ui, sans-serif;
+  min-width: 0;
+}
+
+.ym-term-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border-bottom: 1px solid #333333;
+}
+
+.ym-term-folder {
+  max-width: 40%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.ym-term-warn {
+  color: #ffb454;
+  white-space: nowrap;
+}
+
+.ym-term-spacer {
+  flex: 1;
+}
+
+.ym-term-btn {
+  padding: 3px 8px;
+  border: 1px solid #555555;
+  border-radius: 6px;
+  background: #2d2d2d;
+  color: #dddddd;
+  font: 12px system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ym-term-btn:hover:not(:disabled) {
+  background: #3a3a3a;
+}
+
+.ym-term-btn.primary {
+  border-color: #6965db;
+  background: #4a47a8;
+  color: #ffffff;
+}
+
+.ym-term-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.ym-term-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: #3a3320;
+  border-bottom: 1px solid #554a2a;
+  line-height: 1.35;
+}
+
+.ym-term-banner > span {
+  flex: 1;
+}
+
+.ym-term-body {
+  flex: 1;
+  min-height: 0;
+  padding: 4px 0 0 6px;
+}
+
+.ym-toolmenu {
+  position: relative;
+  display: flex;
+  gap: 2px;
+}
+
+.ym-toolmenu-list {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 20;
+  min-width: 230px;
+  margin-top: 4px;
+  padding: 4px;
+  border: 1px solid #555555;
+  border-radius: 8px;
+  background: #2d2d2d;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.ym-toolmenu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 6px 8px;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  color: #dddddd;
+  font: 12px system-ui, sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ym-toolmenu-item:hover:not(:disabled) {
+  background: #3d3d55;
+}
+
+.ym-toolmenu-item:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.ym-toolmenu-item small,
+.ym-toolmenu-note {
+  color: #9a9aa8;
+}
+
+.ym-toolmenu-note {
+  padding: 6px 8px;
+}
+
+.ym-term-toggle {
+  position: absolute;
+  right: 64px;
+  bottom: 14px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #c8c8d0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #444444;
+  cursor: pointer;
+}
+
+.ym-term-toggle:hover,
+.ym-term-toggle.active {
+  background: #e0dfff;
+  color: #4a47a8;
+}
+
+.ym-term-dot {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2f9e44;
+}
